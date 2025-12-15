@@ -1,0 +1,5 @@
+{
+  "name": "Prismatic",
+  "description": "A dynamic, algorithmic color palette generator based on HSL stepping logic. Visualize and manipulate color relationships in real-time.",
+  "requestFramePermissions": []
+}
